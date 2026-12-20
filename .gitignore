@@ -1,0 +1,16 @@
+# Private notes / documents (not part of the project)
+docs/*.docx
+*.docx
+
+# Build output
+build/
+*.bin
+*.elf
+*.map
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+~$*
